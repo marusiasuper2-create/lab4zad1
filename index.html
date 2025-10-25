@@ -1,0 +1,68 @@
+<!DOCTYPE html> 
+<html lang="ru"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Лабораторная работа: Селекторы CSS</title> 
+    <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+    <header> 
+        <style>.main-title {color: red;}</style>
+        <h1 class="main-title">Красный</h1> 
+        <nav> 
+            <ul class="nav-list"> 
+        <style>
+           .green { color: green; }
+           .blue { color: blue; }
+           .yellow { color: yellow; }
+        </style>
+
+                <li><a href="#" class="green">Зеленый</a></li>
+                <li><a href="#" class="blue">Синий</a></li>
+                <li><a href="#" class="yellow">Желтый</a></li> 
+                <!-- заменили классы -->
+            </ul> 
+        </nav> 
+    </header> 
+     
+    <section class="content"> 
+        <article class="post" id="first-post"> 
+            <h2>Пост 1:<span style="color: orange;">Оранжевый</span></h2> 
+            <p style="color: orange;">Этот блок текста должен стать оранжевым.</p> 
+        </article> 
+         
+        <article class="post"> 
+            <h2>Пост 2:<span style="color: purple;">Фиолетовый</span></h2> 
+            <p style="color:blueviolet">Этот блок текста должен стать фиолетовым.</p> 
+        </article> 
+    </section> 
+ 
+    <section class="sidebar"> 
+        <div class="widget"> 
+            <h3 style="color: palevioletred;">Розовый</h3> 
+            <ul class="color-list"> 
+                <li>Цвет: <span style="color: gray;">Серый</span></li> 
+                <li>Цвет: <span style="color: brown;">Коричневый</span></li> 
+                <li class="highlighted">Цвет: <span style="color: black;">Черный</span></li> 
+            </ul> 
+        </div> 
+ 
+        <div class="widget important-widget"> 
+            <h3 style="color: maroon;">Бордовый</h3> 
+            <style> .note {color: maroon}</style>
+            <p class="note">Этот текст должен стать бордовым.</p> 
+        </div> 
+    </section> 
+ 
+    <footer> 
+        <form action="#" class="form"> 
+            <label for="name">Введите имя:</label> 
+            <style>input::placeholder {color: white;}</style>
+            <input type="text" id="name" placeholder="Белый"> 
+            <style> .submit-btn {color: black}</style>
+            <button type="submit" class="submit-btn">Черный</button> 
+        </form> 
+    </footer> 
+</body> 
+</html> 
